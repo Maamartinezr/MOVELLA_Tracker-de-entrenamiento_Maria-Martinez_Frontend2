@@ -1,0 +1,310 @@
+$ node scripts/verificar.mjs
+
+Verificando formato…
+Checking formatting...
+All matched files use Prettier code style!
+
+Verificando ESLint…
+
+Verificando Jest y cobertura…
+PASS src/__tests__/App.test.jsx (55.938 s)
+FAIL src/__tests__/Profile.test.jsx (142.503 s)
+  ● presenta seis avatares y guarda la elección junto con el momento vital
+
+    thrown: "Exceeded timeout of 15000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      4 | import App from "../App";
+      5 | import { initialState, STORAGE_KEY, readState } from "../storage";
+    > 6 | test("presenta seis avatares y guarda la elección junto con el momento vital", async () => {
+        | ^
+      7 |   const user = userEvent.setup();
+      8 |   const save = jest.fn();
+      9 |   render(<ProfileForm state={initialState} onSave={save} />);
+
+      at Object.test (src/__tests__/Profile.test.jsx:6:1)
+
+  ● las seis etapas tienen la descripción solicitada y permiten no elegir
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: ""
+    Received: "ninez"
+
+      68 |   ).toBe(true);
+      69 |   await user.click(screen.getByRole("button", { name: "Guardar cambios" }));
+    > 70 |   expect(save.mock.calls[0][0].lifeStage).toBe("");
+         |                                           ^
+      71 | });
+      72 | test("migra perfiles anteriores y descarta identificadores no válidos", () => {
+      73 |   localStorage.setItem(
+
+      at Object.toBe (src/__tests__/Profile.test.jsx:70:43)
+
+  ● persiste el perfil completo y cancelar conserva las elecciones guardadas
+
+    Unable to find role="button" and name "Ver Pilates para conectar"
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"app-shell "[39m
+        [36m>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"skip-link"[39m
+            [33mhref[39m=[32m"#main"[39m
+          [36m>[39m
+            [0mSaltar al contenido[0m
+          [36m</a>[39m
+          [36m<aside[39m
+            [33mclass[39m=[32m"sidebar"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"sidebar-top"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"brand"[39m
+              [36m>[39m
+                [36m<img[39m
+                  [33malt[39m=[32m""[39m
+                  [33mheight[39m=[32m"40"[39m
+                  [33msrc[39m=[32m"/mark.svg"[39m
+                  [33mwidth[39m=[32m"40"[39m
+                [36m/>[39m
+                [36m<span>[39m
+                  [0mMOVELLA[0m
+                  [36m<small>[39m
+                    [0mMOVE · STRENGTHEN · EVOLVE[0m
+                  [36m</small>[39m
+                [36m</span>[39m
+              [36m</span>[39m
+              [36m<button[39m
+                [33maria-label[39m=[32m"Contraer menú"[39m
+                [33mclass[39m=[32m"collapse-button icon-button"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-panel-left-close"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"18"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"18"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<rect[39m
+                    [33mheight[39m=[32m"18"[39m
+                    [33mrx[39m=[32m"2"[39m
+                    [33mwidth[39m=[32m"18"[39m
+                    [33mx[39m=[32m"3"[39m
+                    [33my[39m=[32m"3"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M9 3v18"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m16 15-3-3 3-3"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</button>[39m
+            [36m</div>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"nav-caption"[39m
+            [36m>[39m
+              [0mTU ESPACIO DE MOVIMIENTO[0m
+            [36m</p>[39m
+            [36m<nav[39m
+              [33maria-label[39m=[32m"Navegación principal"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33maria-current[39m=[32m"page"[39m
+                [33mclass[39m=[32m"nav-item active"[39m
+                [33mtitle[39m=[32m"Inicio"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-house"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"21"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"21"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [36m<span>[39m
+                  [0mInicio[0m
+                [36m</span>[39m
+                [36m<i />[39m
+              [36m</button>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"nav-item "[39m
+                [33mtitle[39m=[32m"Entrenar"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-dumbbell"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"21"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"21"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M14.4 14.4 9.6 9.6"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21.5 21.5-1.4-1.4"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M3.9 3.9 2.5 2.5"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [36m<span>[39m
+                  [0mEntrenar[0m
+                [36m</span>[39m
+              [36m</button>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"nav-item "[39m
+                [33mtitle[39m=[32m"Mi plan"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-calendar-days"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"21"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"21"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M8 2v4"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M16 2v4"[39m
+                  [36m/>[39m
+                  [36m<rect[39m
+                    [33mheight[39m=[32m"18"[39m
+                    [33mrx[39m=[32m"2"[39m
+                    [33mwidth[39m=[32m"18"[39m
+                    [33mx[39m=[32m"3"[39m
+                    [33my[39m=[32m"4"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[...
+
+      101 |   const user = userEvent.setup();
+      102 |   render(<App />);
+    > 103 |   await screen.findByRole("button", { name: "Ver Pilates para conectar" });
+          |                ^
+      104 |   await user.click(
+      105 |     screen.getByRole("button", { name: "Mi perfil", exact: true }),
+      106 |   );
+
+      at waitForWrapper (node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/wait-for.js:163:27)
+      at node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+      at Object.findByRole (src/__tests__/Profile.test.jsx:103:16)
+
+PASS src/__tests__/Catalog.test.js (8.362 s)
+PASS src/__tests__/Player.test.jsx
+PASS src/__tests__/api.test.js
+PASS src/__tests__/storage.test.js
+
+Test Suites: 1 failed, 5 passed, 6 total
+Tests:       3 failed, 23 passed, 26 total
+Snapshots:   0 total
+Time:        223.97 s
+Ran all test suites.
+Test results written to: docs\evidencias\jest-results.json
+
+Verificando compilación Vite…
+vite v7.2.2 building client environment for production...
+transforming...
+✓ 1818 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                             0.66 kB │ gzip:  0.40 kB
+dist/assets/inter-vietnamese-400-normal-DMkecbls.woff2      4.97 kB
+dist/assets/inter-vietnamese-600-normal-Cc8MFFhd.woff2      5.10 kB
+dist/assets/inter-vietnamese-500-normal-DOriooB6.woff2      5.11 kB
+dist/assets/inter-greek-ext-400-normal-DGGRlc-M.woff2       5.26 kB
+dist/assets/inter-greek-ext-500-normal-C4iEst2y.woff2       5.43 kB
+dist/assets/inter-greek-ext-600-normal-DRtmH8MT.woff2       5.43 kB
+dist/assets/inter-vietnamese-400-normal-Bbgyi5SW.woff       6.50 kB
+dist/assets/inter-vietnamese-500-normal-mJboJaSs.woff       6.60 kB
+dist/assets/inter-vietnamese-600-normal-BuLX-rYi.woff       6.64 kB
+dist/assets/inter-greek-ext-400-normal-KugGGMne.woff        7.06 kB
+dist/assets/inter-greek-ext-500-normal-2j5mBUwD.woff        7.19 kB
+dist/assets/inter-greek-ext-600-normal-B8X0CLgF.woff        7.21 kB
+dist/assets/sora-latin-ext-400-normal-D9XaZDpA.woff2        7.41 kB
+dist/assets/sora-latin-ext-500-normal-pGFPEIEG.woff2        7.47 kB
+dist/assets/sora-latin-ext-600-normal-FXybn-fF.woff2        7.52 kB
+dist/assets/inter-cyrillic-400-normal-obahsSVq.woff2        7.71 kB
+dist/assets/inter-greek-400-normal-B4URO6DV.woff2           7.78 kB
+dist/assets/inter-cyrillic-500-normal-BasfLYem.woff2        7.90 kB
+dist/assets/inter-greek-500-normal-BIZE56-Y.woff2           7.92 kB
+dist/assets/inter-greek-600-normal-plRanbMR.woff2           7.94 kB
+dist/assets/inter-cyrillic-600-normal-CWCymEST.woff2        7.97 kB
+dist/assets/sora-latin-ext-400-normal-DCNXyGhb.woff         9.61 kB
+dist/assets/sora-latin-ext-500-normal-D7aKS9Yu.woff         9.71 kB
+dist/assets/sora-latin-ext-600-normal-twPIfn8t.woff         9.78 kB
+dist/assets/inter-cyrillic-400-normal-HOLc17fK.woff         9.78 kB
+dist/assets/inter-greek-400-normal-q2sYcFCs.woff            9.92 kB
+dist/assets/inter-cyrillic-600-normal-4D_pXhcN.woff         9.94 kB
+dist/assets/inter-cyrillic-500-normal-CxZf_p3X.woff         9.94 kB
+dist/assets/inter-greek-500-normal-Xzm54t5V.woff            9.98 kB
+dist/assets/inter-greek-600-normal-BZpKdvQh.woff           10.03 kB
+dist/assets/inter-cyrillic-ext-400-normal-BQZuk6qB.woff2   10.23 kB
+dist/assets/inter-cyrillic-ext-500-normal-B0yAr1jD.woff2   10.43 kB
+dist/assets/inter-cyrillic-ext-600-normal-Dfes3d0z.woff2   10.48 kB
+dist/assets/inter-cyrillic-ext-400-normal-DQukG94-.woff    13.34 kB
+dist/assets/inter-cyrillic-ext-500-normal-BmqWE9Dz.woff    13.45 kB
+dist/assets/inter-cyrillic-ext-600-normal-Bcila6Z-.woff    13.46 kB
+dist/assets/sora-latin-400-normal-DhRtpwiA.woff2           14.74 kB
+dist/assets/sora-latin-600-normal-ifZEVkag.woff2           14.97 kB
+dist/assets/sora-latin-500-normal-JI_dmBvP.woff2           15.01 kB
+dist/assets/sora-latin-400-normal-l8SGSYkh.woff            18.55 kB
+dist/assets/sora-latin-600-normal-ClGqUdxE.woff            18.85 kB
+dist/assets/sora-latin-500-normal-CTWBM4es.woff            18.91 kB
+dist/assets/inter-latin-400-normal-C38fXH4l.woff2          23.66 kB
+dist/assets/inter-latin-500-normal-Cerq10X2.woff2          24.27 kB
+dist/assets/inter-latin-600-normal-LgqL8muc.woff2          24.45 kB
+dist/assets/inter-latin-400-normal-CyCys3Eg.woff           30.70 kB
+dist/assets/inter-latin-600-normal-CiBQ2DWP.woff           31.26 kB
+dist/assets/inter-latin-500-normal-BL9OpVg8.woff           31.28 kB
+dist/assets/inter-latin-ext-400-normal-C1nco2VV.woff2      35.00 kB
+dist/assets/inter-latin-ext-500-normal-CV4jyFjo.woff2      36.02 kB
+dist/assets/inter-latin-ext-600-normal-D2bJ5OIk.woff2      36.26 kB
+dist/assets/inter-latin-ext-400-normal-77YHD8bZ.woff       47.56 kB
+dist/assets/inter-latin-ext-500-normal-BxGbmqWO.woff       48.49 kB
+dist/assets/inter-latin-ext-600-normal-CIVaiw4L.woff       48.67 kB
+dist/assets/index--yoqUINQ.css                             47.13 kB │ gzip:  9.86 kB
+dist/assets/graphql-Bcb-elan.js                           183.99 kB │ gzip: 47.08 kB
+dist/assets/index-zxsWnOna.js                             239.16 kB │ gzip: 75.65 kB
+dist/assets/browser-D2tQB4qt.js                           287.16 kB │ gzip: 96.09 kB
+✓ built in 12.17s
+Actualizados docs/RESULTADOS.md y docs/informe.html desde resultados de ejecución.
+[ELIFECYCLE] Command failed with exit code 1.

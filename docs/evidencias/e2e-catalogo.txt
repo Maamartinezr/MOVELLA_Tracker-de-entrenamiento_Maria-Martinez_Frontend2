@@ -1,0 +1,86 @@
+$ node scripts/e2e.mjs electron
+
+
+DevTools listening on ws://127.0.0.1:55636/devtools/browser/cacb4892-e9f1-4a61-9540-541b9e9a7c4d
+[29076:1214/190532.933:ERROR:content\browser\devtools\devtools_http_handler.cc:303] Error writing DevTools active port to file C:\Users\Marialex\AppData\Roaming\Cypress\DevToolsActivePort: El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso. (0x20)
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        15.7.1                                                                         │
+  │ Browser:        Electron 138 (headless)                                                        │
+  │ Node Version:   v24.22.3 (C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915 │
+  │                 -0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\node\bin\node.exe)            │
+  │ Specs:          1 found (movella.cy.js)                                                        │
+  │ Searched:       cypress/e2e/**/*.cy.{js,jsx,ts,tsx}                                            │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  movella.cy.js                                                                   (1 of 1)
+
+
+  MOVELLA · flujos principales
+    √ 1. explora REST, combina filtros y consulta el detalle GraphQL (26234ms)
+    √ 2. agrega una rutina al plan, evita duplicados y conserva el plan al recargar (27064ms)
+    √ 3. guarda favoritos y los recupera después de recargar (22289ms)
+    √ 4. realiza una sesión guiada, pausa y registra su progreso (16331ms)
+    √ 5. adapta navegación a móvil sin desbordamiento horizontal (9444ms)
+    √ 6. configura nombre, meta y apariencia persistentes (18968ms)
+
+
+  6 passing (2m)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        6                                                                                │
+  │ Passing:      6                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  7                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     2 minutes, 2 seconds                                                             │
+  │ Spec Ran:     movella.cy.js                                                                    │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\capturas\movella.cy.js\01-inicio-escritorio.png                             
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\capturas\movella.cy.js\02-detalle-graphql.png                               
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\capturas\movella.cy.js\03-plan.png                                          
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\capturas\movella.cy.js\04-progreso-real.png                                 
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati      (390x720)
+     vo\docs\evidencias\capturas\movella.cy.js\05-inicio-movil.png                                  
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati      (768x720)
+     vo\docs\evidencias\capturas\movella.cy.js\06-progreso-tablet.png                               
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\capturas\movella.cy.js\07-modo-oscuro.png                                   
+
+
+  (Video)
+
+  -  Video output: C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicativo\docs\evidencias\videos\movella.cy.js.mp4
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ √  movella.cy.js                            02:02        6        6        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    √  All specs passed!                        02:02        6        6        -        -        -  
+

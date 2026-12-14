@@ -1,0 +1,24 @@
+{
+  "executedAt": "2026-12-14T22:09:27.143Z",
+  "node": "v24.22.3",
+  "format": {
+    "exitCode": 0,
+    "startedAt": "2026-12-14T22:05:14.947Z",
+    "finishedAt": "2026-12-14T22:05:18.367Z"
+  },
+  "lint": {
+    "exitCode": 0,
+    "startedAt": "2026-12-14T22:05:18.367Z",
+    "finishedAt": "2026-12-14T22:05:25.632Z"
+  },
+  "unit": {
+    "exitCode": 0,
+    "startedAt": "2026-12-14T22:10:09.8656556Z",
+    "finishedAt": "2026-12-14T22:10:46.4912435Z"
+  },
+  "build": {
+    "exitCode": 0,
+    "startedAt": "2026-12-14T22:09:13.224Z",
+    "finishedAt": "2026-12-14T22:09:27.142Z"
+  }
+}

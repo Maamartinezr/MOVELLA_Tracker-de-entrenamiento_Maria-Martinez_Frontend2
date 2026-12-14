@@ -1,0 +1,14 @@
+$ jest --coverage --runInBand "--json" "--outputFile=docs/evidencias/jest-results.json"
+PASS src/__tests__/Profile.test.jsx (7.463 s)
+PASS src/__tests__/App.test.jsx (13.972 s)
+PASS src/__tests__/Catalog.test.js
+PASS src/__tests__/api.test.js
+PASS src/__tests__/Player.test.jsx
+PASS src/__tests__/storage.test.js
+
+Test Suites: 6 passed, 6 total
+Tests:       26 passed, 26 total
+Snapshots:   0 total
+Time:        32.877 s, estimated 215 s
+Ran all test suites.
+Test results written to: docs\evidencias\jest-results.json

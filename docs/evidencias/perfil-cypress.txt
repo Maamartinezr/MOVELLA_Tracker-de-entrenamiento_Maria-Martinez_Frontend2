@@ -1,0 +1,72 @@
+
+
+DevTools listening on ws://127.0.0.1:62132/devtools/browser/091e906e-b2eb-4deb-8aa5-0583fb174912
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        15.7.1                                                                         │
+  │ Browser:        Electron 138 (headless)                                                        │
+  │ Node Version:   v24.22.3 (C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915 │
+  │                 -0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\node\bin\node.exe)            │
+  │ Specs:          1 found (perfil.cy.js)                                                         │
+  │ Searched:       scripts/perfil.cy.js                                                           │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  perfil.cy.js                                                                    (1 of 1)
+
+
+  Perfil personalizado de MOVELLA
+    √ ofrece seis avatares, tooltips y persistencia después de recargar (8873ms)
+    √ permite elegir en móvil y cancelar sin perder el perfil anterior (5189ms)
+
+
+  2 passing (14s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      2                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  3                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     14 seconds                                                                       │
+  │ Spec Ran:     perfil.cy.js                                                                     │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\perfil\capturas\perfil.cy.js\perfil-avatares-escritorio.png                 
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\perfil\capturas\perfil.cy.js\perfil-etapas-escritorio.png                   
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati      (390x720)
+     vo\docs\evidencias\perfil\capturas\perfil.cy.js\perfil-avatares-movil.png                      
+
+
+  (Video)
+
+  -  Video output: C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicativo\docs\evidencias\perfil\videos\perfil.cy.js.mp4
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ √  perfil.cy.js                             00:14        2        2        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    √  All specs passed!                        00:14        2        2        -        -        -  
+

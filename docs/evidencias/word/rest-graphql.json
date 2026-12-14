@@ -1,0 +1,124 @@
+{
+  "rest": [
+    {
+      "id": "pilates-flow",
+      "title": "Pilates para conectar",
+      "discipline": "Pilates",
+      "category": "Movilidad",
+      "duration": 15,
+      "level": "Principiante",
+      "focus": "Control y equilibrio",
+      "color": "lavender",
+      "art": "stretch"
+    },
+    {
+      "id": "fuerza-base",
+      "title": "Tu primera rutina de fuerza",
+      "discipline": "Calistenia",
+      "category": "Fuerza",
+      "duration": 20,
+      "level": "Principiante",
+      "focus": "Fuerza con tu propio peso",
+      "color": "gold",
+      "art": "squat"
+    },
+    {
+      "id": "pilates-core",
+      "title": "Un centro más fuerte",
+      "discipline": "Pilates",
+      "category": "Fuerza",
+      "duration": 25,
+      "level": "Intermedio",
+      "focus": "Core y estabilidad",
+      "color": "rose",
+      "art": "stretch"
+    },
+    {
+      "id": "energia-total",
+      "title": "Energía de cuerpo completo",
+      "discipline": "Calistenia",
+      "category": "Cardio",
+      "duration": 30,
+      "level": "Intermedio",
+      "focus": "Resistencia y energía",
+      "color": "plum",
+      "art": "squat"
+    },
+    {
+      "id": "movilidad-suave",
+      "title": "Pausa, respira y fluye",
+      "discipline": "Pilates",
+      "category": "Movilidad",
+      "duration": 10,
+      "level": "Principiante",
+      "focus": "Movilidad y bienestar",
+      "color": "sage",
+      "art": "stretch"
+    },
+    {
+      "id": "fuerza-progresiva",
+      "title": "Un paso más de fuerza",
+      "discipline": "Calistenia",
+      "category": "Fuerza",
+      "duration": 35,
+      "level": "Avanzado",
+      "focus": "Fuerza y progresión",
+      "color": "lavender",
+      "art": "squat"
+    }
+  ],
+  "graphql": {
+    "data": {
+      "workout": {
+        "id": "pilates-flow",
+        "title": "Pilates para conectar",
+        "discipline": "Pilates",
+        "category": "Movilidad",
+        "duration": 15,
+        "level": "Principiante",
+        "focus": "Control y equilibrio",
+        "color": "lavender",
+        "art": "stretch",
+        "description": "Un momento para ti. Conecta la respiración con movimientos suaves y conscientes.",
+        "calories": 65,
+        "equipment": "Colchoneta",
+        "exercises": [
+          {
+            "name": "Respiración consciente",
+            "reps": "5 respiraciones",
+            "seconds": 60,
+            "cue": "Inhala por la nariz y exhala despacio. Mantén los hombros relajados."
+          },
+          {
+            "name": "Puente de glúteos",
+            "reps": "10 repeticiones",
+            "seconds": 90,
+            "cue": "Con los pies apoyados, eleva la pelvis sin arquear la espalda."
+          },
+          {
+            "name": "Elevación lateral de pierna",
+            "reps": "8 por lado",
+            "seconds": 90,
+            "cue": "De lado, mantén la pelvis estable y mueve la pierna con control."
+          },
+          {
+            "name": "Estiramiento final",
+            "reps": "30 segundos por lado",
+            "seconds": 60,
+            "cue": "Busca una tensión suave y respira sin forzar el movimiento."
+          }
+        ]
+      }
+    }
+  },
+  "request": {
+    "operationName": "WorkoutDetail",
+    "query": "query WorkoutDetail($id: ID!) { workout(id: $id) { id title exercises { name reps } calories } }",
+    "variables": {
+      "id": "pilates-flow"
+    }
+  },
+  "restStatus": 200,
+  "graphqlStatus": 200,
+  "capturedAt": "2026-12-14T21:21:14.715Z"
+}

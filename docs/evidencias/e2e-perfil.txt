@@ -1,0 +1,81 @@
+$ node scripts/e2e.mjs electron
+
+
+DevTools listening on ws://127.0.0.1:62701/devtools/browser/8ec4a0f8-1c33-4bf2-bdfe-b4aa5f9f2c68
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        15.7.1                                                                         │
+  │ Browser:        Electron 138 (headless)                                                        │
+  │ Node Version:   v24.22.3 (C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915 │
+  │                 -0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\node\bin\node.exe)            │
+  │ Specs:          1 found (movella.cy.js)                                                        │
+  │ Searched:       cypress/e2e/**/*.cy.{js,jsx,ts,tsx}                                            │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  movella.cy.js                                                                   (1 of 1)
+
+
+  MOVELLA · flujos principales
+    1) "before each" hook for "1. explora REST, combina filtros y consulta el detalle GraphQL"
+
+
+  0 passing (15s)
+  1 failing
+
+  1) MOVELLA · flujos principales
+       "before each" hook for "1. explora REST, combina filtros y consulta el detalle GraphQL":
+     AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Hola, María' within the selector: 'h1' but never did.
+
+Because this error occurred during a `before each` hook we are skipping the remaining tests in the current suite: `MOVELLA · flujos principales`
+      at Context.eval (webpack://movella/./cypress/e2e/movella.cy.js:8:37)
+
+
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        6                                                                                │
+  │ Passing:      0                                                                                │
+  │ Failing:      1                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      5                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     14 seconds                                                                       │
+  │ Spec Ran:     movella.cy.js                                                                    │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\capturas\movella.cy.js\MOVELLA · flujos principales -- 1. exp               
+     lora REST, combina filtros y consulta el detalle GraphQL -- before each hook (fa               
+     iled).png                                                                                      
+
+
+  (Video)
+
+  -  Video output: C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicativo\docs\evidencias\videos\movella.cy.js.mp4
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ×  movella.cy.js                            00:14        6        -        1        -        5 │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ×  1 of 1 failed (100%)                     00:14        6        -        1        -        5  
+
+[ELIFECYCLE] Command failed with exit code 1.

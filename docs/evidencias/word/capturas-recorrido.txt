@@ -1,0 +1,90 @@
+
+
+DevTools listening on ws://127.0.0.1:57913/devtools/browser/4dfd1c5e-186c-40e4-9d63-eae6fd78dc1e
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        15.7.1                                                                         │
+  │ Browser:        Electron 138 (headless)                                                        │
+  │ Node Version:   v24.22.3 (C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915 │
+  │                 -0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\node\bin\node.exe)            │
+  │ Specs:          1 found (evidencias-word.cy.js)                                                │
+  │ Searched:       scripts/evidencias-word.cy.js                                                  │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  evidencias-word.cy.js                                                           (1 of 1)
+
+
+  Capturas complementarias para el informe Word
+    √ registra catálogo, filtros, guía y progreso del aplicativo (12576ms)
+    √ registra respuestas HTTP reales del backend simulado por MSW (2424ms)
+    √ fotografía los registros de Jest, cobertura, Cypress y calidad (3330ms)
+
+
+  3 passing (19s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  11                                                                               │
+  │ Video:        true                                                                             │
+  │ Duration:     18 seconds                                                                       │
+  │ Spec Ran:     evidencias-word.cy.js                                                            │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\word-capturas\evidencias-word.cy.js\08-catalogo.png                         
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\word-capturas\evidencias-word.cy.js\09-filtros-favoritos.png                
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\word-capturas\evidencias-word.cy.js\10-secuencia-detalle.png                
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\word-capturas\evidencias-word.cy.js\11-guia-temporizador.png                
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\word-capturas\evidencias-word.cy.js\12-historial.png                        
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati      (390x720)
+     vo\docs\evidencias\word-capturas\evidencias-word.cy.js\13-catalogo-movil.png                   
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\word-capturas\evidencias-word.cy.js\14-rest-graphql.png                     
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\word-capturas\evidencias-word.cy.js\15-cobertura-jest.png                   
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\word-capturas\evidencias-word.cy.js\16-jest-rtl.png                         
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\word-capturas\evidencias-word.cy.js\17-cypress-navegadores.pn               
+     g                                                                                              
+  -  C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicati     (1280x720)
+     vo\docs\evidencias\word-capturas\evidencias-word.cy.js\18-lint-build.png                       
+
+
+  (Video)
+
+  -  Video output: C:\Users\Marialex\Desktop\DUOC UC\9no\Frontend II\S8 sumativa 3\Movella_aplicativo\docs\evidencias\word-videos\evidencias-word.cy.js.mp4
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ √  evidencias-word.cy.js                    00:18        3        3        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    √  All specs passed!                        00:18        3        3        -        -        -  
+
