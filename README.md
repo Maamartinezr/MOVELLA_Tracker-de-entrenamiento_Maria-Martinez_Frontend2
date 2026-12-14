@@ -4,9 +4,13 @@ Aplicación web responsive para mujeres adultas que practican pilates y calisten
 
 ## Abrir la aplicación
 
-Con las dependencias instaladas, ejecuta `pnpm dev` en esta carpeta y abre **http://127.0.0.1:5174/**. También puedes usar `iniciar.cmd`. Mantén la terminal abierta mientras utilizas la aplicación. No abras `index.html` con doble clic: MSW necesita un servidor HTTP local.
+Con las dependencias instaladas, ejecuta `pnpm dev` en esta carpeta y abre **http://127.0.0.1:5174/** en el modo local. 
+También puedes usar `iniciar.cmd`. Mantén la terminal abierta mientras utilizas la aplicación. No abras `index.html` con doble clic: MSW necesita un servidor HTTP local.
 
-Requisitos de instalación en otro equipo: Node.js 22.12 o superior y pnpm 11. Instala con `pnpm install --frozen-lockfile`. El Service Worker de MSW ya se incluye en `public/mockServiceWorker.js`; para regenerarlo: `pnpm exec msw init public --save`.
+Requisitos de instalación en otro equipo: 
+Node.js 22.12 o superior y pnpm 11. 
+Instala con `pnpm install --frozen-lockfile`.
+El Service Worker de MSW ya se incluye en `public/mockServiceWorker.js`; para regenerarlo: `pnpm exec msw init public --save`.
 
 ## Qué puedes hacer
 
@@ -39,10 +43,7 @@ El estado se guarda en `localStorage` con la clave `movella-v1`. El perfil inici
 Para ejecutar E2E: deja `pnpm dev` en una terminal y ejecuta Cypress en otra. Las pruebas limpian los datos locales del navegador de pruebas antes de cada caso.
 
 ## Entrega y evidencias
-
-- [Informe académico y matriz de requisitos](docs/INFORME.md).
 - [Resultados reales y registro por navegador](docs/RESULTADOS.md).
-- [Informe visual imprimible](docs/informe.html).
 - [Decisiones de diseño y recursos](docs/DISENO.md).
 - [Estado del repositorio](docs/REPOSITORIO.md).
 - `docs/evidencias/`: resultados Jest, logs Cypress, capturas y videos.
@@ -53,6 +54,16 @@ La guía es textual; no incluye videos instructivos. Las ilustraciones son decor
 
 ## Arquitectura
 
-`src/App.jsx` coordina navegación y estado. Los componentes reutilizables están en `src/components/`. `src/api.js` concentra las llamadas HTTP; `src/mocks/` define las respuestas compartidas por navegador y Jest. `src/storage.js` valida la persistencia y calcula el progreso. Las pruebas están en `src/__tests__/` y `cypress/e2e/`.
+`src/App.jsx` coordina navegación y estado. 
+Los componentes reutilizables están en `src/components/`. `src/api.js` concentra las llamadas HTTP
+`src/mocks/` define las respuestas compartidas por navegador y Jest. 
+`src/storage.js` valida la persistencia y calcula el progreso
+Las pruebas están en `src/__tests__/` y `cypress/e2e/`.
 
 Los endpoints REST y GraphQL se simulan con MSW, también en la compilación de demostración. No existe un backend remoto. Los mocks quedan fuera de cobertura porque representan la infraestructura de prueba; los servicios HTTP, datos, lógica, vistas y componentes sí se incluyen. El arranque de React y las pruebas también quedan fuera del denominador.
+
+## Autoría
+
+María Alejandra Martínez Reverol
+
+Proyecto desarrollado para la Sumativa 3 de la asignatura **Frontend II**.
